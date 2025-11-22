@@ -1,0 +1,33 @@
+@baseUrl=http://localhost:5000
+
+POST {{baseUrl}}/pets
+Content-Type: application/json
+
+{
+  "name": "Tommy",
+  "species": "Dog",
+  "breed": "German Shepherd",
+  "age": 3,
+  "weight": 25.5,
+  "ownerName": "Durga Katwal",
+  "ownerPhone": "9800000000",
+  "medicalHistory": "Vaccinated"
+}
+
+###  READ - Get All Pets
+GET {{baseUrl}}/pets
+Content-Type: application/json
+
+###Get by Id
+GET {{baseUrl}}/pets/1
+Content-Type: application/json
+
+###  UPDATE - Update Pet by ID 
+PUT {{baseUrl}}/pets/1
+Content-Type: application/json
+
+{
+  "name": "Tommy Updated",
+  "weight": 26.0,
+  "medicalHistory": "Vaccinated and Dewormed"
+}
