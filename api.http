@@ -4,13 +4,13 @@ POST {{baseUrl}}/pets
 Content-Type: application/json
 
 {
-  "name": "Tommy",
+  "name": "Tiger",
   "species": "Dog",
   "breed": "German Shepherd",
-  "age": 3,
-  "weight": 25.5,
+  "age": 2,
+  "weight": 25,
   "ownerName": "Durga Katwal",
-  "ownerPhone": "9800000000",
+  "ownerPhone": "9821616165",
   "medicalHistory": "Vaccinated"
 }
 
@@ -27,7 +27,29 @@ PUT {{baseUrl}}/pets/1
 Content-Type: application/json
 
 {
-  "name": "Tommy Updated",
-  "weight": 26.0,
+  "ownerPhone": "9816756849",
   "medicalHistory": "Vaccinated and Dewormed"
 }
+
+###  DELETE - Delete Pet by ID 
+DELETE {{baseUrl}}/pets/1
+Content-Type: application/json
+
+### Post appointment for pet id 2
+
+POST {{baseUrl}}/appointments
+Content-Type: application/json
+
+{
+  "date":"2025-12-02",
+  "reason":"Vaccination and checkup",
+  "pet_id":2
+}
+
+###Get all appointments
+GET {{baseUrl}}/appointments
+Content-Type: application/json
+
+###Get appointments by id
+GET {{baseUrl}}/appointments/2
+Content-Type: application/json
